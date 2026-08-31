@@ -23,6 +23,32 @@ Waru adalah sistem manajemen restoran dan POS yang terdiri dari:
 - Backend API untuk autentikasi, menu, order, payment, kitchen, inventory, promo, review, analytics, dan AI assistant.
 - Frontend web untuk dashboard pelanggan dan admin.
 
+## Integrasi Frontend dan Backend
+
+WARU dibangun sebagai monorepo dengan dua bagian utama yang saling terhubung:
+
+- Frontend: aplikasi web berbasis Next.js untuk customer, cashier, kitchen, dan owner.
+- Backend: API berbasis Elysia/Bun yang menangani autentikasi, menu, order, pembayaran, inventaris, analytics, serta Business Assistant.
+
+Alur integrasi secara umum:
+
+1. Frontend mengirim request ke backend melalui URL API yang diatur pada variabel lingkungan seperti `NEXT_PUBLIC_API_URL`.
+2. Backend memproses request, melakukan validasi, autentikasi, dan akses ke database MongoDB.
+3. Backend mengembalikan response dalam format JSON ke frontend.
+4. Frontend menampilkan data ke UI, lalu mengirim aksi pengguna kembali ke backend untuk proses lanjutan.
+
+Komponen utama yang terintegrasi:
+
+- Auth & User: login, register, role-based access
+- Menu: katalog produk dari backend ditampilkan di frontend
+- Order: frontend mengirim pesanan, backend menyimpan transaksi dan status order
+- Payment: frontend memanggil metode pembayaran QRIS/tunai yang dikelola backend
+- Inventory: owner mengubah stok dari dashboard frontend, backend memperbarui data stok
+- Analytics: backend menghitung pendapatan, transaksi, dan rating, frontend menampilkan dashboard
+- AI Assistant: query bisnis dari frontend diproses backend menggunakan model AI dan data operasional
+
+Dengan demikian, frontend berperan sebagai antarmuka pengguna, sedangkan backend menjadi sumber data dan logika bisnis utama.
+
 ## Status Implementasi
 
 | No. | Aspek yang Diuji | Hasil Implementasi | Status |
