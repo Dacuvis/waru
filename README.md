@@ -23,6 +23,45 @@ Waru adalah sistem manajemen restoran dan POS yang terdiri dari:
 - Backend API untuk autentikasi, menu, order, payment, kitchen, inventory, promo, review, analytics, dan AI assistant.
 - Frontend web untuk dashboard pelanggan dan admin.
 
+## Status Implementasi
+
+| No. | Aspek yang Diuji | Hasil Implementasi | Status |
+| --- | --- | --- | --- |
+| 1 | Registrasi dan Login | Sistem menyediakan registrasi akun dan autentikasi pengguna sebelum mengakses fungsi sistem. | Terimplementasi |
+| 2 | Multi-Role | Sistem membedakan akses dan fungsi berdasarkan peran pengguna dalam operasional WARU. | Terimplementasi |
+| 3 | Katalog Menu | Sistem menampilkan daftar menu beserta foto, nama, kategori, harga, dan ketersediaan. | Terimplementasi |
+| 4 | Pengelolaan Menu | Owner dapat menambah, melihat, mengubah, dan menghapus data menu melalui modul administrasi. | Terimplementasi |
+| 5 | Pemesanan | Sistem dapat mencatat pesanan berdasarkan meja, pemesan, item, jumlah, dan total tagihan. | Terimplementasi |
+| 6 | Pembayaran Tunai | Sistem menyediakan pembayaran tunai dan perhitungan nilai pembayaran. | Terimplementasi |
+| 7 | Pembayaran QRIS | Sistem menyediakan metode pembayaran QRIS melalui integrasi pembayaran digital. | Terimplementasi |
+| 8 | Riwayat Pembayaran | Transaksi pembayaran dapat ditampilkan kembali beserta metode, nominal, waktu, dan status pembayaran. | Terimplementasi |
+| 9 | Operasional Dapur | Pesanan dapat diteruskan ke antrean dapur dan dikelola berdasarkan status proses pesanan. | Terimplementasi |
+| 10 | Manajemen Inventaris | Owner dapat menambah, mengubah, menghapus, dan melakukan penyesuaian stok bahan baku. | Terimplementasi |
+| 11 | Monitoring Stok | Sistem mengelompokkan kondisi inventaris menjadi stok aman, stok menipis, dan stok habis berdasarkan data persediaan. | Terimplementasi |
+| 12 | Dashboard Owner | Sistem menyediakan portal administrasi untuk mengakses katalog, inventaris, analitik, dan Business Assistant. | Terimplementasi |
+| 13 | Analitik Pendapatan | Sistem menyajikan total pendapatan, jumlah transaksi, rata-rata pesanan, dan tren penjualan. | Terimplementasi |
+| 14 | Analitik Pembayaran | Sistem menampilkan proporsi penggunaan pembayaran tunai dan QRIS. | Terimplementasi |
+| 15 | Analitik Menu | Sistem menampilkan peringkat menu berdasarkan jumlah produk terjual dan omzet. | Terimplementasi |
+| 16 | Analitik Ulasan | Sistem menyediakan bagian sebaran rating pelanggan sebagai informasi evaluasi usaha. | Terimplementasi |
+| 17 | Business Assistant - Inventaris | Business Assistant dapat memberikan ringkasan kondisi stok berdasarkan konteks data inventaris yang tersedia. | Terimplementasi |
+| 18 | Business Chat | Owner dapat mengajukan pertanyaan bisnis menggunakan bahasa alami melalui antarmuka percakapan. | Terimplementasi |
+
+## User Flow
+
+![User Flow](public/USERFLOW.drawio.png)
+
+## Keseluruhan Flow WARU
+
+![Keseluruhan Flow WARU](public/FLOWNEW.drawio.png)
+
+### Catatan
+
+- Customer dapat melihat menu tanpa login, tetapi harus masuk saat checkout.
+- Pembayaran dapat dilakukan melalui QRIS atau tunai.
+- Cashier memverifikasi pembayaran dan mengirim pesanan ke kitchen.
+- Kitchen memproses pesanan berdasarkan status yang berlaku.
+- Owner memantau menu, inventaris, analitik, dan Business Assistant.
+
 ## Prasyarat
 
 Pastikan perangkat Anda sudah memiliki:
