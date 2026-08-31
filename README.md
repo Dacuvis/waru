@@ -96,6 +96,45 @@ cd frontend
 npm run dev
 ```
 
+## Akun Dummy untuk Testing
+
+Password untuk semua akun dummy adalah: `password123`
+
+```json
+[
+  {
+    "name": "Dummy Customer",
+    "email": "customer@test.com",
+    "password": "$2b$10$jpP9bRjqZwIKmdf9koVeaO/6QgaHGAKaNGVAUTAph4EiauBoLIuTq",
+    "createdAt": { "$date": "2026-08-31T00:00:00.000Z" },
+    "role": "customer"
+  },
+  {
+    "name": "Dummy Kitchen",
+    "email": "kitchen@test.com",
+    "password": "$2b$10$JxRGQM07/IKwY3JadTe5Ne5S5xLOZklX0t9EmmlynPfEDzoqAIhnS",
+    "createdAt": { "$date": "2026-08-31T00:00:00.000Z" },
+    "role": "kitchen"
+  },
+  {
+    "name": "Dummy Boss",
+    "email": "boss@test.com",
+    "password": "$2b$10$BrpXsk1NIr6RMQ5fihQoAuRjS0/OXhS4itMlky16E53ow.fwEnssK",
+    "createdAt": { "$date": "2026-08-31T00:00:00.000Z" },
+    "role": "boss"
+  },
+  {
+    "name": "Dummy Cashier",
+    "email": "cashier@test.com",
+    "password": "$2b$10$tH11f1BtT5jcTlBR8.DwQ.wlbpGfKgJXYAZkFC43OpgtkNRMdnfhy",
+    "createdAt": { "$date": "2026-08-31T00:00:00.000Z" },
+    "role": "cashier"
+  }
+]
+```
+
+Gunakan email dan password di atas untuk mencoba login sesuai peran masing-masing.
+
 ## Kontribusi
 
 Bila ingin mengembangkan proyek secara bersama-sama, disarankan untuk:
